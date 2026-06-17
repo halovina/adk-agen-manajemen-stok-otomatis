@@ -1,0 +1,8 @@
+product_line,month,units_sold,current_stock,unit_price_usd,supplier
+Electronic accessories,2026-05,1200,50,15.00,ElectroParts Corp
+Electronic accessories,2026-04,1150,120,15.00,ElectroParts Corp
+Electronic accessories,2026-03,980,180,15.00,ElectroParts Corp
+Home & Lifestyle,2026-05,420,380,45.00,HomeDecor Ltd
+Home & Lifestyle,2026-04,400,410,45.00,HomeDecor Ltd
+Sports & Travel,2026-05,250,220,60.00,ActiveGear Co
+Health & Beauty,2026-05,650,510,25.00,GlowBeauty Inc
